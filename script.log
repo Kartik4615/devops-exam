@@ -1,0 +1,53 @@
+Present Working Directory:
+/c/Users/lacs.lab/exam
+
+Current User:
+lacs.lab
+
+Memory Resources:
+
+Free Disk available:
+Filesystem                                    Size  Used Avail Use% Mounted on
+C:/Users/lacs.lab/AppData/Local/Programs/Git  200G   70G  130G  35% /
+D:                                            228G  6.5G  222G   3% /d
+E:                                             49G   40G  8.9G  82% /e
+
+Files in current directory:
+total 34
+drwxr-xr-x 1 lacs.lab 1049089     0 Sep 25 11:36 .
+drwxr-xr-x 1 lacs.lab 1049089     0 Sep 25 10:49 ..
+-rw-r--r-- 1 lacs.lab 1049089 12288 Sep 25 11:03 .Readme.md.swp
+-rw-r--r-- 1 lacs.lab 1049089  1551 Sep 25 11:20 Readme.md
+-rw-r--r-- 1 lacs.lab 1049089   435 Sep 25 11:36 script.log
+-rwxr-xr-x 1 lacs.lab 1049089   500 Sep 25 11:27 script.sh
+
+#!/bin/bash
+
+# Print the present working directory
+echo "Present Working Directory:"
+pwd
+echo
+
+#  Print the current user's name
+echo "Current User:"
+whoami
+echo
+
+# Print the amount of memory resources available
+echo "Memory Resources:"
+free -h
+echo
+
+# Print the amount disk space available
+echo "Free Disk available:"
+df -h
+echo
+
+# List all files in the current directory
+echo "Files in current directory:"
+ls -la
+echo
+
+# Print the contents of this script itself
+echo"Contents of script.sh"
+cat "$0"
